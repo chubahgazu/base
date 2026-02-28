@@ -46,17 +46,6 @@ export const Hero = () => {
                         Идея →<br />Продакшен
                     </motion.h1>
                 </div>
-
-                <div className="overflow-hidden mt-6">
-                    <motion.p
-                        initial={{ y: "100%", opacity: 0 }}
-                        animate={{ y: 0, opacity: 1 }}
-                        transition={{ duration: 1, ease: [0.16, 1, 0.3, 1], delay: 0.4 }}
-                        className="text-xl md:text-2xl font-mono uppercase tracking-widest text-[#a3a3a3]"
-                    >
-                        За 5 дней. Не месяц.
-                    </motion.p>
-                </div>
             </div>
         </section>
     );
